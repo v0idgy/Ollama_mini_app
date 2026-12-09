@@ -80,7 +80,7 @@ def render_sources(sources: list[tuple[str, float]]) -> None:
 
 def main() -> None:
     st.set_page_config(page_title="Cat Facts Chatbot", page_icon="🐱", layout="centered")
-    st.title("🐱 Cat Facts RAG Chatbot")
+    st.title("Cat Facts RAG Chatbot")
     st.caption("Ask a question about cats and get an answer grounded in `cat-facts.txt`.")
 
     with st.sidebar:
